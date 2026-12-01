@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Drawing Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>JavaScript Drawing Application</h1>
+
+        <div class="toolbar">
+            <label for="shape">Select Shape:</label>
+
+            <select id="shape">
+                <option value="line">Line</option>
+                <option value="rectangle">Rectangle</option>
+                <option value="circle">Circle</option>
+            </select>
+
+            <button onclick="clearCanvas()">Clear Canvas</button>
+        </div>
+
+        <canvas id="drawingCanvas" width="700" height="400">
+        </canvas>
+
+        <p>Choose a shape and drag your mouse on the canvas to draw.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
